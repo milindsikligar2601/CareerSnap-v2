@@ -1,0 +1,21 @@
+title,noc_code,noc_title,city,province,salary_min,salary_max,salary_per,hours_min,hours_max,work_schedule,employment_type,vacancies,education,experience,posted_date,dataset_month
+Retail Salesperson,64100,Retail salespersons and visual merchandisers,Niagara Falls,Ontario,17.60,19.00,Hour,20,35,Day Weekend,Part-time,3,Secondary school,None,2026-10-08,2026-10
+Food Counter Attendant,65201,Food counter attendants kitchen helpers and related support occupations,Niagara Falls,Ontario,17.60,18.50,Hour,15,30,Evening Weekend,Part-time,5,Secondary school,None,2026-10-12,2026-10
+Cook,63200,Cooks,St. Catharines,Ontario,19.00,22.00,Hour,30,40,Evening Weekend,Full-time,2,Secondary school,1 year,2026-10-05,2026-10
+Material Handler,75101,Material handlers,Toronto,Ontario,20.00,23.00,Hour,35,40,Night Weekend,Full-time,4,Secondary school,None,2026-10-15,2026-10
+Retail Salesperson,64100,Retail salespersons and visual merchandisers,Regina,Saskatchewan,16.00,18.00,Hour,20,30,Day Weekend,Part-time,2,Secondary school,None,2026-10-10,2026-10
+Food Counter Attendant,65201,Food counter attendants kitchen helpers and related support occupations,Calgary,Alberta,17.00,19.00,Hour,20,35,Day Evening,Part-time,6,Secondary school,None,2026-10-18,2026-10
+Cook,63200,Cooks,Edmonton,Alberta,18.50,21.00,Hour,25,40,Evening,Full-time,3,Secondary school,1 year,2026-10-07,2026-10
+Material Handler,75101,Material handlers,Calgary,Alberta,21.00,24.00,Hour,40,40,Night,Full-time,5,Secondary school,None,2026-10-20,2026-10
+Data Analyst,21223,Database Analysts and Data Administrators,Toronto,Ontario,65000,75000,Year,35,40,Day,Full-time,1,Bachelor's degree,1 year,2026-10-11,2026-10
+Data Analyst,21223,Database Analysts and Data Administrators,Remote,Ontario,65000,75000,Year,35,40,Day,Full-time,1,Bachelor's degree,1 year,2026-10-14,2026-10
+Data Scientist,21211,Data Scientists,Toronto,Ontario,90000,110000,Year,37.5,40,Day,Full-time,1,Bachelor's degree,2 years,2026-10-09,2026-10
+Business Systems Specialist,21221,Business Systems Specialists,Ottawa,Ontario,70000,85000,Year,35,40,Day,Full-time,1,Bachelor's degree,1 year,2026-10-16,2026-10
+Information Systems Specialist,21222,Information Systems Specialists,Regina,Saskatchewan,68000,82000,Year,35,40,Day,Full-time,1,Bachelor's degree,1 year,2026-10-13,2026-10
+Retail Salesperson,64100,Retail salespersons and visual merchandisers,Fredericton,New Brunswick,16.00,17.50,Hour,15,25,Day Weekend,Part-time,2,Secondary school,None,2026-10-06,2026-10
+Food Counter Attendant,65201,Food counter attendants kitchen helpers and related support occupations,Fredericton,New Brunswick,15.50,17.00,Hour,15,30,Evening Weekend,Part-time,3,Secondary school,None,2026-10-19,2026-10
+Cook,63200,Cooks,Niagara Falls,Ontario,18.00,20.50,Hour,30,40,Day Evening,Full-time,1,Secondary school,None,2026-10-21,2026-10
+Data Analyst,21223,Database Analysts and Data Administrators,Fredericton,New Brunswick,66858,91120,Year,35,40,Day,Full-time,1,Bachelor's degree,1 year,2026-10-04,2026-10
+Retail Salesperson,64100,Retail salespersons and visual merchandisers,St. Catharines,Ontario,17.60,18.75,Hour,20,32,Day Weekend,Part-time,4,Secondary school,None,2026-10-22,2026-10
+Material Handler,75101,Material handlers,Edmonton,Alberta,20.50,23.50,Hour,40,40,Night Weekend,Full-time,2,Secondary school,None,2026-10-17,2026-10
+Food Counter Attendant,65201,Food counter attendants kitchen helpers and related support occupations,Toronto,Ontario,17.60,19.25,Hour,20,35,Evening Night,Part-time,8,Secondary school,None,2026-10-23,2026-10
